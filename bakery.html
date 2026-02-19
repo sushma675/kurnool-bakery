@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="bake.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Crumbs Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+<h1>Sweet Crumbs Bakery</h1>
+<p>Freshly Baked Happiness Everyday 🍩</p>
+</header>
+
+<nav>
+<a href="#" onclick="showPage('home')">Home</a>
+<a href="#" onclick="showPage('cakes')">Cakes</a>
+<a href="#" onclick="showPage('snacks')">Snacks</a>
+<a href="#" onclick="showPage('milkshakes')">Milkshakes</a>
+<a href="#" onclick="showPage('contact')">Contact</a>
+</nav>
+
+<section id="home" class="active">
+<div class="hero">
+<h2>Delicious Treats Made With Love ❤️</h2>
+</div>
+</section>
+
+<section id="cakes">
+<h2 style="text-align:center;margin-bottom:30px;">Our Cakes</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599785209707-28c76e3e7c53">
+<h3>Chocolate Cake</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+<h3>Strawberry Cake</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636">
+<h3>Vanilla Cream Cake</h3>
+</div>
+</div>
+</section>
+
+<section id="snacks">
+<h2 style="text-align:center;margin-bottom:30px;">Tasty Snacks</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589308078055-8320d1f1a8f7">
+<h3>Croissants</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec">
+<h3>Donuts</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908176997-431eb9f2d7d1">
+<h3>Cookies</h3>
+</div>
+</div>
+</section>
+
+<section id="milkshakes">
+<h2 style="text-align:center;margin-bottom:30px;">Refreshing Milkshakes</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90">
+<h3>Chocolate Shake</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699">
+<h3>Strawberry Shake</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307">
+<h3>Oreo Shake</h3>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 style="text-align:center;margin-bottom:20px;">Contact Us</h2>
+<p style="text-align:center;">📍 123 Sweet Street, Dessert City</p>
+<p style="text-align:center;">📞 +1 234 567 890</p>
+<p style="text-align:center;">📧 info@sweetcrumbs.com</p>
+<button>Order Now</button>
+</section>
+
+<footer>
+<p>© 2026 Sweet Crumbs Bakery | Designed with ❤️</p>
+</footer>
+
+<script>
+function showPage(pageId){
+  document.querySelectorAll("section").forEach(section=>{
+    section.classList.remove("active");
+  });
+  document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
